@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdelhamid | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body class="bg-slate-900 text-white overflow-x-hidden">
+
+    <!-- Progress bar -->
+    <div class="progress-bar"></div>
+
+<nav class="fixed w-full z-50 bg-slate-900 border-b border-white/500 transition-all duration-500">
+    <div class="max-w-6xl mx-auto flex justify-between items-center p-6">
+        <h1 class="text-2xl font-bold bg-gradient-to-r from-sky-400 to-indigo-500 bg-clip-text text-transparent">
+            Abdelhamid Alem
+        </h1>
+        <div class="hidden md:flex space-x-8 font-medium">
+            <a href="#about" class="nav-link transition-colors hover:text-sky-400">About</a>
+            <a href="#skills" class="nav-link transition-colors hover:text-sky-400">Skills</a>
+            <a href="#projects" class="nav-link transition-colors hover:text-sky-400">Projects</a>
+            <a href="#contact" class="bg-sky-500/10 border border-sky-500/50 px-4 py-1 rounded-full text-sky-400 hover:bg-sky-500 hover:text-white transition-all">Contact</a>
+        </div>
+    </div>
+</nav>
+
+   <section class="hero min-h-screen flex flex-col justify-center items-center text-center px-6 relative">
+    
+    <!-- Optional subtle animated background -->
+    <div class="hero-bg"></div>
+
+    <!-- Portrait -->
+    <div class="hero-photo-container relative w-48 h-48 md:w-64 md:h-64 mb-6">
+        <img src="images/abdelhamidalem.jpg" alt="" class="hero-photo rounded-full shadow-2xl object-cover w-full h-full border-4 border-gradient-to-r from-sky-400 to-indigo-500">
+    </div>
+
+    <h1 class="hero-title text-5xl md:text-7xl font-black mb-4 tracking-tighter">
+        Hello, I'm <span class="text-sky-500">Abdelhamid Alem</span>
+    </h1>
+    <p class="hero-subtitle text-lg md:text-2xl text-slate-400 mb-8 max-w-2xl italic">
+        Full Stack Developer (Laravel + Vue)
+    </p>
+    <div class="hero-btn">
+        <a href="#projects" class="bg-sky-500 hover:bg-sky-400 text-white font-bold px-8 py-4 rounded-full transition-all shadow-lg shadow-sky-500/20">
+            Explore Projects
+        </a>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator"></div>
+</section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about max-w-6xl mx-auto py-32 px-6 grid md:grid-cols-2 gap-16 items-center">
+        <div class="relative group about-img-container">
+            <div class="absolute -inset-1 bg-gradient-to-r from-sky-500 to-indigo-500 rounded-xl blur opacity-25 group-hover:opacity-75 transition duration-1000"></div>
+            <img src="images/abdelhamidalem.jpg" alt="Algeria" class="relative rounded-xl shadow-2xl w-full object-cover h-full">
+        </div>
+        <div class="about-text">
+    <h2 class="text-4xl font-bold mb-6">About Me</h2>
+    <p class="text-slate-300 text-lg leading-relaxed mb-6">
+        I'm <span class="text-sky-400">Abdelhamid</span>, a passionate Full Stack Developer from Algeria. I specialize in building modern, responsive, and high-performance web applications using the <span class="text-sky-400">Laravel</span> ecosystem for the backend and <span class="text-sky-400">Vue.js</span> for the frontend. 
+    </p>
+    <p class="text-slate-300 text-lg leading-relaxed mb-6">
+        With a strong foundation in <span class="text-sky-400">JavaScript (ES6+)</span>, <span class="text-sky-400">Tailwind CSS</span>, and <span class="text-sky-400">MySQL</span>, I create seamless user experiences and scalable applications. I also have experience in desktop applications with <span class="text-sky-400">Electron</span> and interactive animations with <span class="text-sky-400">GSAP</span>.
+    </p>
+    <p class="text-slate-300 text-lg leading-relaxed">
+        I love turning ideas into digital solutions that are not only functional but also visually engaging. When I'm not coding, I enjoy exploring new technologies, improving my skills, and contributing to open-source projects.
+    </p>
+</div>
+    </section>
+
+    <section id="skills" class="skills py-32 bg-slate-800/30">
+    <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl font-bold mb-16 text-center">Technical Toolbox</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+            
+            <div class="skill-card relative p-10 bg-slate-800/80 backdrop-blur border border-slate-700 rounded-2xl text-center overflow-hidden group shadow-2xl hover:border-red-500/50" data-color="#ef4444">
+                <div class="glow-effect absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <span class="relative z-10 font-black text-xl tracking-tighter text-slate-400 group-hover:text-red-400 transition-colors">LARAVEL</span>
+            </div>
+
+            <div class="skill-card relative p-10 bg-slate-800/80 backdrop-blur border border-slate-700 rounded-2xl text-center overflow-hidden group shadow-2xl hover:border-emerald-500/50" data-color="#10b981">
+                <div class="glow-effect absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <span class="relative z-10 font-black text-xl tracking-tighter text-slate-400 group-hover:text-emerald-400 transition-colors">VUE.JS</span>
+            </div>
+
+            <div class="skill-card relative p-10 bg-slate-800/80 backdrop-blur border border-slate-700 rounded-2xl text-center overflow-hidden group shadow-2xl hover:border-sky-400/50" data-color="#38bdf8">
+                <div class="glow-effect absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <span class="relative z-10 font-black text-xl tracking-tighter text-slate-400 group-hover:text-sky-400 transition-colors">TAILWIND</span>
+            </div>
+
+            <div class="skill-card relative p-10 bg-slate-800/80 backdrop-blur border border-slate-700 rounded-2xl text-center overflow-hidden group shadow-2xl hover:border-indigo-500/50" data-color="#6366f1">
+                <div class="glow-effect absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <span class="relative z-10 font-black text-xl tracking-tighter text-slate-400 group-hover:text-indigo-400 transition-colors">PHP 8</span>
+            </div>
+
+            <div class="skill-card relative p-10 bg-slate-800/80 backdrop-blur border border-slate-700 rounded-2xl text-center overflow-hidden group shadow-2xl hover:border-orange-500/50" data-color="#f59e0b">
+                <div class="glow-effect absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <span class="relative z-10 font-black text-xl tracking-tighter text-slate-400 group-hover:text-orange-400 transition-colors">MYSQL</span>
+            </div>
+
+            <div class="skill-card relative p-10 bg-slate-800/80 backdrop-blur border border-slate-700 rounded-2xl text-center overflow-hidden group shadow-2xl hover:border-yellow-400/50" data-color="#facc15">
+                <div class="glow-effect absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <span class="relative z-10 font-black text-xl tracking-tighter text-slate-400 group-hover:text-yellow-400 transition-colors">JS (ES6+)</span>
+            </div>
+
+            <div class="skill-card relative p-10 bg-slate-800/80 backdrop-blur border border-slate-700 rounded-2xl text-center overflow-hidden group shadow-2xl hover:border-blue-400/50" data-color="#60a5fa">
+                <div class="glow-effect absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <span class="relative z-10 font-black text-xl tracking-tighter text-slate-400 group-hover:text-blue-400 transition-colors">ELECTRON</span>
+            </div>
+
+            <div class="skill-card relative p-10 bg-slate-800/80 backdrop-blur border border-slate-700 rounded-2xl text-center overflow-hidden group shadow-2xl hover:border-lime-400/50" data-color="#a3e635">
+                <div class="glow-effect absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <span class="relative z-10 font-black text-xl tracking-tighter text-slate-400 group-hover:text-lime-400 transition-colors">GSAP</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+    <!-- PROJECTS -->
+    <section id="projects" class="projects max-w-6xl mx-auto py-32 px-6">
+        <h2 class="text-4xl font-bold mb-16 text-center">Featured Projects</h2>
+       <div class="grid md:grid-cols-3 gap-8">
+    <div class="project-card bg-slate-800/80 backdrop-blur p-8 rounded-2xl border border-slate-700 group">
+        <h3 class="text-2xl font-bold mb-3 group-hover:text-sky-400 transition-colors">Naftal DRA Expense</h3>
+        
+        <div class="flex gap-2 mb-4">
+            <span class="text-xs bg-sky-500/20 text-sky-400 px-2 py-1 rounded">Laravel</span>
+            <span class="text-xs bg-indigo-500/20 text-indigo-400 px-2 py-1 rounded">Vue</span>
+            <span class="text-xs bg-sky-500/20 text-sky-400 px-2 py-1 rounded">MySql</span>
+            <span class="text-xs bg-sky-500/20 text-sky-400 px-2 py-1 rounded">Inertia</span>
+        </div>
+        
+        <p class="text-slate-400 mb-6 italic">Full Stack Web App </p>
+
+        <a href="https://github.com/hamidalem/NAFTAL_PFE2025" 
+           target="_blank" 
+           class="magnetic-btn w-full block text-center bg-slate-700 py-3 rounded-lg group-hover:bg-sky-500 text-white font-semibold transition-colors">
+            <span class="btn-text">View on GitHub</span>
+        </a>
+    </div>
+
+            <div class="project-card bg-slate-800/80 backdrop-blur p-8 rounded-2xl border border-slate-700 group">
+                <h3 class="text-2xl font-bold mb-3 group-hover:text-sky-400 transition-colors">Laptop Manager</h3>
+                <div class="flex gap-2 mb-4">
+                    <span class="text-xs bg-sky-500/20 text-sky-400 px-2 py-1 rounded">Laravel</span>
+                    <span class="text-xs bg-sky-500/20 text-sky-400 px-2 py-1 rounded">MySql</span>
+                    <span class="text-xs bg-indigo-500/20 text-indigo-400 px-2 py-1 rounded">React</span>
+                </div>
+                <p class="text-slate-400 mb-6 italic">Manage a Laptop Store</p>
+               <a href="https://github.com/hamidalem/LaptopManager" 
+           target="_blank" 
+           class="magnetic-btn w-full block text-center bg-slate-700 py-3 rounded-lg group-hover:bg-sky-500 text-white font-semibold transition-colors">
+            <span class="btn-text">View on GitHub</span>
+        </a>
+            </div>
+            <div class="project-card bg-slate-800/80 backdrop-blur p-8 rounded-2xl border border-slate-700 group">
+                <h3 class="text-2xl font-bold mb-3 group-hover:text-sky-400 transition-colors">DecaPlast</h3>
+                <div class="flex gap-2 mb-4">
+                    <span class="text-xs bg-sky-500/20 text-sky-400 px-2 py-1 rounded">Laravel</span>
+                    <span class="text-xs bg-sky-500/20 text-sky-400 px-2 py-1 rounded">Vue.js</span>
+                    <span class="text-xs bg-sky-500/20 text-sky-400 px-2 py-1 rounded">PHP</span>
+                    <span class="text-xs bg-indigo-500/20 text-indigo-400 px-2 py-1 rounded">Tailwind</span>
+                </div>
+                <p class="text-slate-400 mb-6 italic">Stock Manager App</p>
+                 <a href="https://github.com/hamidalem/DecaPlast" 
+           target="_blank" 
+           class="magnetic-btn w-full block text-center bg-slate-700 py-3 rounded-lg group-hover:bg-sky-500 text-white font-semibold transition-colors">
+            <span class="btn-text">View on GitHub</span>
+        </a>
+            </div>
+        </div>
+    </section>
+
+<section id="contact" class="contact py-32 bg-slate-800/50">
+    <div class="max-w-2xl mx-auto px-6 text-center">
+        <h2 class="text-4xl font-bold mb-12">Get In Touch</h2>
+        
+        <form id="contact-form" action="https://formspree.io/f/xaqpddrl" method="POST" class="space-y-6 text-left">
+            <div class="grid md:grid-cols-2 gap-6">
+                <input type="text" name="name" required placeholder="Full Name" 
+                    class="w-full p-4 rounded-xl bg-slate-900 border border-slate-700 focus:border-sky-500 outline-none transition-all">
+                
+                <input type="email" name="email" required placeholder="Email Address" 
+                    class="w-full p-4 rounded-xl bg-slate-900 border border-slate-700 focus:border-sky-500 outline-none transition-all">
+            </div>
+
+            <textarea name="message" rows="4" required placeholder="Your Message" 
+                class="w-full p-4 rounded-xl bg-slate-900 border border-slate-700 focus:border-sky-500 outline-none transition-all"></textarea>
+            
+            <button type="submit" id="submit-btn" class="magnetic-btn w-full bg-sky-500 hover:bg-sky-400 text-white font-bold py-4 rounded-xl shadow-lg transition-all">
+                <span class="btn-text">Send Message</span>
+            </button>
+        </form>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="py-8 bg-slate-900 border-t border-white/20">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-center items-center gap-20 text-slate-400 text-sm md:text-base">
+        <span>© 2026 Abdelhamid Alem</span>
+        <span>
+            <a href="https://wa.me/213666405144" target="_blank" class="hover:text-green-500 transition-colors">
+                +213 666 405 144
+            </a>
+        </span>
+        <span><a href="mailto:alemabdelhamid06@gmail.com" class="hover:text-sky-400 transition-colors">alemabdelhamid06@gmail.com</a></span>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

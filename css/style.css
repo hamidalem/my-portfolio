@@ -1,0 +1,108 @@
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Hide elements initially for GSAP reveal */
+.hero-title, .hero-subtitle, .hero-btn, 
+.hero-photo, .about-text, .about-img-container, 
+.skill-card, .project-card, .contact form {
+    visibility: hidden;
+}
+
+/* Glassmorphism Navbar */
+.nav-active {
+    backdrop-filter: blur(15px);
+    background: rgba(15, 23, 42, 0.85) !important;
+    padding: 10px 0 !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Progress Bar */
+.progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(to right, #0ea5e9, #6366f1);
+    transform-origin: left;
+    transform: scaleX(0);
+    z-index: 1000;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+}
+
+.hero-photo {
+    visibility: hidden;
+    border: 4px solid rgba(14, 165, 233, 0.7);
+    box-shadow: 0 0 40px rgba(14, 165, 233, 0.3);
+}
+
+/* Floating skill card container */
+.skills {
+    perspective: 1500px;
+}
+
+.skill-card {
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+    will-change: transform;
+}
+
+.skill-card span {
+    display: inline-block;
+    transform: translateZ(40px);
+}
+
+.glow-effect {
+    background: radial-gradient(circle at center, rgba(56, 189, 248, 0.2) 0%, transparent 75%);
+}
+
+/* Hero animated background */
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(14,165,233,0.05) 0%, transparent 80%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Scroll indicator at bottom of hero */
+.scroll-indicator {
+    position: absolute;
+    bottom: 20px;
+    width: 30px;
+    height: 50px;
+    border: 2px solid #0ea5e9;
+    border-radius: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    box-sizing: border-box;
+}
+.scroll-indicator::after {
+    content: '';
+    display: block;
+    width: 8px;
+    height: 8px;
+    background: #0ea5e9;
+    border-radius: 50%;
+    margin: 5px auto;
+    animation: scrollBounce 1.5s infinite;
+}
+
+@keyframes scrollBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(20px); }
+}
+
+/* NAVBAR GLASS EFFECT ON SCROLL */
+.nav-active {
+    backdrop-filter: blur(15px);
+    background: rgba(15, 23, 42, 0.6); /* semi-transparent dark */
+    padding: 10px 0 !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
